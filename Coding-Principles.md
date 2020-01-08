@@ -1,10 +1,10 @@
 ## Hard-coded values
 
-To facilitate reproducibility, figures and tables should always be generated programmatically and never include hard-coded values. The `tablefill` package of `gslab_make` is a useful tool to help create complex tables.
+To facilitate reproducibility, figures and tables should always be generated programmatically and never include hard-coded values. The `tablefill` package of `tt_make` is a useful tool to help create complex tables.
 
 ## In-text values
 
-Frequently, it is necessary to include values derived from calculations in the text of a document. For example, we may wish to reference a coefficient from a regression specification. To facilitate reproducibility and avoid text from becoming outdated, it is recommended to include values programatically. Below, we detail two method for doing so. 
+Frequently, it is necessary to include values derived from calculations in the text of a document. For example, we may wish to reference a coefficient from a regression specification. To facilitate reproducibility and avoid text from becoming outdated, it is recommended to include values programmatically. Below, we detail two methods for doing so. 
 
 ### Method 1
 
@@ -46,12 +46,12 @@ Include the value as a TeX macro.
 
 ### Method 2
 
-Use the `textfill` package of `gslab_make`. Method 2 should only be used for particularly complicated instances of text.
+Use the `textfill` package of `tt_make`. Method 2 should only be used for particularly complicated instances of text.
 
 ### Comments
 
-In cases where including a hard-coded value in-text is unavoidable, include a red LaTeX [comment](https://github.com/gentzkow/ra-manual/wiki/Paper-Production#comments) for fact-checking. Yellow LyX comments should be used for comments between coauthors to be resolved and deleted.
+In cases where including a hard-coded value in-text is unavoidable, include a red LaTeX [comment] for fact-checking. Yellow LyX comments should be used for comments between coauthors to be resolved and deleted.
 
 ## Export figures
 
-Figures should always be exported in a high quality format such as EPS or PDF. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
+Figures should always be exported in a high-quality format such as EPS or PDF. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
