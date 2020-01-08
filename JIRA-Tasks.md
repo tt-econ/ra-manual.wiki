@@ -93,9 +93,9 @@ The deliverable must contain enough information that another user could replicat
 - Account creation: After setting up a username from the invitation email, please visit this [JIRA link](https://ttecon.atlassian.net/secure/ViewProfile.jspa?name=<username>), replacing <username> with your username, and upload an avatar. You can either use any picture of your choice or use a letter avatar from [this Dropbox folder](https://www.dropbox.com/sh/9q3h2ro710kvg5p/AABHjLE7-QVJJLzcEgLUG1-Ra?dl=0).
 
 - Task roles in the workflow:
--- The Assignee is responsible for ensuring the completion of the task. The Assignee should hit the "Start" button at the top of a task page when work on a task begins to move the status of the task from "Open" to "In Progress." The Assignee should hit the “Submit” button at the top of the page when a task is ready to be "Under Review." 
--- The Reporter is responsible for making the decision to close (“Accept”) or re-open (“Revise and Resubmit”) a task. The Reporter is expected to leave a comment to explain what revisions are necessary for the task to be completed. The Reporter may also choose to leave a comment when closing a task.
-–- The "Shelve" option is used to when a task is temporarily on hold, by moving a task that is “In Progress” back to the status "Open."
+  + The Assignee is responsible for ensuring the completion of the task. The Assignee should hit the "Start" button at the top of a task page when work on a task begins to move the status of the task from "Open" to "In Progress." The Assignee should hit the “Submit” button at the top of the page when a task is ready to be "Under Review." 
+  + The Reporter is responsible for making the decision to close (“Accept”) or re-open (“Revise and Resubmit”) a task. The Reporter is expected to leave a comment to explain what revisions are necessary for the task to be completed. The Reporter may also choose to leave a comment when closing a task.
+  + The "Shelve" option is used to when a task is temporarily on hold, by moving a task that is “In Progress” back to the status "Open."
 
 - The Assignee is expected to use the Time tracking function to log their working hours regularly.
 
