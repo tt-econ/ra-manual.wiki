@@ -40,6 +40,9 @@ In some cases, we have to store data on a secure server. For the BU Shared Compu
 
 A good command of the command line is helpful. See for example this [free tutorial](http://linuxcommand.org/lc3_learning_the_shell.php). On the command line, you will need to use a command-line-based text editor. This [interactive Vim tutorial](https://www.openvim.com/) is a good introduction.
 
+**Setup Steps:** Vim is included in any Unix/Linux system. For a set of useful Vim settings, refer to our [dotfiles](https://github.com/ttecon/dotfiles). Ask a lab member to give you access to any secure server you will need for your project(s).
+
+
 ### Python
 
 We use Python to control the running of code and for many other data building and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry and [one on economic modeling](https://python.quantecon.org) by Thomas J. Sargent and John Stachurski. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual.
