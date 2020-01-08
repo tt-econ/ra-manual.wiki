@@ -3,4 +3,4 @@
 * [Setup](https://github.com/ttecon/ra_manual/wiki/Setup)
 * [JIRA Tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks)
 * [Workflow](https://github.com/ttecon/ra_manual/wiki/Workflow)
-* [Coding Principles](https://github.com/ttecon/ra_manual/wiki/Coding-Principles)
+* [Reproducibility of Tables and Figures](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Tables-and-Figures)
