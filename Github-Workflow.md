@@ -1,18 +1,18 @@
-By default, we follow the [Github Flow](https://guides.github.com/introduction/flow/) workflow model. All work on an issue happens in a separate repository *branch*. When work is done, the assignee issues a *pull request* which may include a request for peer review. Once review (if any) is complete, the changes are *merged* back to the master branch and the final comment / deliverable are posted.
+By default, we follow the [Github Flow](https://guides.github.com/introduction/flow/) workflow model. All work on a task happens in a separate repository *branch*. When work is done, the assignee issues a *pull request* which may include a request for peer review. Once review (if any) is complete, the changes are *merged* back to the master branch and the final comment / deliverable are posted.
 
-In some cases we may use simpler workflows -- for example skipping the branch/merge steps and just committing directly to `master`. See the [Exceptions](https://github.com/gentzkow/template/wiki/Workflow#exceptions-to-standard-workflow) section below.
+In some cases, we may use simpler workflows -- for example skipping the branch/merge steps and just committing directly to `master`. See the [Exceptions](https://github.com/ttecon/ra_manual/wiki/Github-Workflow#exceptions-to-standard-workflow) section below.
 
 ## Branch
 
 The assignee should create a new branch using `git branch` or `git checkout -b` on the command line, by clicking the "add branch" icon in the Github desktop client, or by creating the branch on the repository's Github page.
 
-The issue branch should be named `issueXXX-description`, where `XX` is the Github issue number and `description` is a version of the issue title (e.g., `issue123-update-appx-figures`). The description can be more compact than the issue title itself, but should be descriptive enough that other team members can understand what is being worked on in the branch.
+The task branch should be named `taskXXX-description`, where `XX` is the JIRA task number and `description` is a version of the issue title (e.g., `task123-update-appx-figures`). The description can be more compact than the task title itself but should be descriptive enough that other team members can understand what is being worked on in the branch.
 
-For complex issues, additional branches can be made off of the main issue branch. These should be named `issueXXX-description/sub-branch-description` (e.g., `issue123-update-appx-figures/refactor`) These sub-issue branches should be merged into the main issue branch before the main issue branch is merged back to the master branch.
+For complex tasks, additional branches can be made off of the main issue branch. These should be named `taskXXX-description/sub-branch-description` (e.g., `task123-update-appx-figures/refactor`) These sub-task branches should be merged into the main task branch before the main task branch is merged back to the master branch.
 
 ## Commit
 
-All commits related to an issue should be made to the issue branch(es).
+All commits related to a task should be made to the task branch(es).
 
 Commits should normally involve changes to code in only one [module](https://github.com/gentzkow/template/wiki/Repository-Structure#modules). 
 
@@ -66,6 +66,6 @@ Once the merge is complete, you should delete the issue branch.
 
 Separately, for some projects / repositories we may decide to use a simplified workflow where we commit everything to `master` by default. This could happen, for example, if some co-authors are unfamiliar with `git` and prefer the simpler workflow. In such cases we need to pay attention to avoid cases where many people will be working on the same content at the same time. We also impose a strict rule that all commits follow complete runs of `make.py`.
 
-**No pull request:** It is permissable to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
+**No pull request:** It is permissible to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
 
-**No peer review:** It is permissable to skip the peer review step when the assignee is confident the output is correct and the issue involves no changes or only minor changes to code that is being merged back to the repository.
+**No peer review:** It is permissible to skip the peer review step when the assignee is confident the output is correct and the issue involves no changes or only minor changes to code that is being merged back to the repository.
