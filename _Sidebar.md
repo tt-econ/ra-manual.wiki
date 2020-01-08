@@ -1,7 +1,7 @@
 ### RA Manual
 * [Introduction](https://github.com/ttecon/ra_manual/wiki/Introduction)
 * [Setup](https://github.com/ttecon/ra_manual/wiki/Setup)
-* [Issues](https://github.com/ttecon/ra_manual/wiki/Issues)
+* [JIRA Tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks)
 * [Workflow](https://github.com/ttecon/ra_manual/wiki/Workflow)
 * [Notes & Related Literature](https://github.com/ttecon/ra_manual/wiki/Notes-&-Related-Literature)
 * [Paper Production](https://github.com/ttecon/ra_manual/wiki/Paper-Production)
