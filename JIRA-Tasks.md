@@ -98,3 +98,5 @@ The deliverable must contain enough information that another user could replicat
 - The Assignee is expected to use the Time tracking function to log their working hours regularly.
 
 - For each day that the Assignee does work on a task, it is required that they update JIRA. This should be in the form of both task comments and time-tracking work logs.
+
+- Note, one can update their avatar by visiting https://ttecon.atlassian.net/secure/ViewProfile.jspa?name=USERNAME, replacing USERNAME with your username.
