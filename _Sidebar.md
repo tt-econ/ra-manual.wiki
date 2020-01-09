@@ -2,6 +2,6 @@
 * [Introduction](https://github.com/ttecon/ra_manual/wiki/Introduction)
 * [Setup](https://github.com/ttecon/ra_manual/wiki/Setup)
 * Workflow 
- * [JIRA Tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks)
- * [Github Workflow](https://github.com/ttecon/ra_manual/wiki/Workflow)
+  * [JIRA Tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks)
+  * [Github Workflow](https://github.com/ttecon/ra_manual/wiki/Github-Workflow)
 * [Reproducibility of Tables and Figures](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Tables-and-Figures)
