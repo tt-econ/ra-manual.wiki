@@ -4,4 +4,5 @@
 * Workflow 
   * [JIRA Tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks)
   * [Github Workflow](https://github.com/ttecon/ra_manual/wiki/Github-Workflow)
-* [Reproducibility of Tables and Figures](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Tables-and-Figures)
+* Coding Principles
+  * [Reproducibility of Tables and Figures](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Tables-and-Figures)
