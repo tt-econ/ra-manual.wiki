@@ -18,7 +18,7 @@ Commits should normally involve changes to code in only one [module](https://git
 
 Any commit that involves changes to code should happen immediately after running a directory's build script (`make.py`). If you do not wish to run all components of a directory you can comment out those components in `make.py` before running it. Exceptions to this rule can be made for minor edits that do not affect the substance of the code (e.g., editing a comment) or in cases where you wish to commit work in progress that is not ready to run; in these cases, your commit message should indicate that the build script was not run (e.g., "make.py not run on this commit"). 
 
-Commits of these types must follow complete runs of `make.py` with nothing commented out: (i) anything merged to `master`; (ii) any commit that defines a final task deliverable; (iii) the final commit before a pull request.
+Commits of the following types must follow complete runs of `make.py` with nothing commented out: (i) anything merged to `master`; (ii) any commit that defines a final task deliverable; (iii) the final commit before a pull request.
 
 Every commit must have a commit message whose first line has the form `TASK-X: Description of commit` where `TASK` is the JIRA project key and `X` is the task number (e.g., "PROJ-123: Add first appendix figure"). All our Github projects are synced with JIRA, which means that TASK-X in JIRA will pick up the commit in the `Development` section.
 
