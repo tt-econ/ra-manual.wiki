@@ -71,6 +71,12 @@ We use [LaTeX](https://www.latex-project.org/) for our projects and occasionally
 
 **Setup Steps:** Stata is commercial software and will be typically purchased / installed through your university.
 
-## Freely available programming books
+## Others
+
+### Freely available programming books
 
 Please see this [repo by the Free Ebook Foundation](https://github.com/EbookFoundation/free-programming-books).
+
+### Text editor
+
+We recommend [Visual Studio Code](https://code.visualstudio.com/) as a text editor. With the right extensions, it can serve as a useful IDE for many programming languages, including [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python), [LaTeX](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop), and others.
