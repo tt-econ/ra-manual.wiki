@@ -1,8 +1,8 @@
-### Data Visualization
+## Data Visualization
 
 We use data visualization to help uncover and exhibit patterns in data and to communicate information to our audiences. Every visualization—graph, map, or image—you create should be easy to interpret and follow the guidelines in [Schwabish 2014](http://www.jstor.org/stable/43193723?seq=1#page_scan_tab_contents). 
 
-### R
+## R
 
 We follow the general guidelines in [Google's R Style Guide](https://google.github.io/styleguide/Rguide.xml). However, we do not follow their naming conventions (don't use dots).
 
@@ -10,7 +10,7 @@ Where the RA manual and the Google rules conflict the RA manual takes precedence
 * We have different conventions for max line length and number of spaces to indent.
 * We do not require that all functions have a comment block describing their uses, though these are encouraged when the purpose of a function would not be clear or where it will be used outside of the file in which it is defined.
 
-### Python
+## Python
 
 We follow Python's style guide [PEP 8](https://www.python.org/dev/peps/pep-0008/#programming-recommendations).
 
@@ -20,9 +20,7 @@ Supplemental resources:
 
 * [Google's Python Style Guide](https://google.github.io/styleguide/pyguide.html), especially recommendations concerning [string formatting](https://google.github.io/styleguide/pyguide.html#Strings) and the rule to always explicitly close [files and sockets](https://google.github.io/styleguide/pyguide.html?showone=Files_and_Sockets#Files_and_Sockets). 
 
-### Stata
-
-
+## Stata
 
 We use two coding styles in Stata: a linear format for very short or simple scripts, and a functional style for longer or more complex scripts.
 
@@ -104,7 +102,7 @@ regress productivity y_average z_average
 there is no way to tell what are the inputs and outputs to the `prepare_data`, `update_variables`, and `merge_new_data` functions and no way to tell where the `productivity`, `y_average`, and `z_average` variables came from. When possible, write functions that only operate on variables that are explicitly passed to the function and do not otherwise touch the data in memory; if a function creates new variable(s), the names of these variables can be specified as part of the function call. This should always be true of ado files; for programs only defined and used within a given .do file, it’s a matter of judgment.
 
 
-#### Merging
+### Merging
 
   *  By default, we should use Stata’s built-in merge command
 
@@ -127,7 +125,7 @@ there is no way to tell what are the inputs and outputs to the `prepare_data`, `
       *  You should follow analogous rules for `mmerge`. E.g., you should always specify the type() option.
 
 
-#### Miscellaneous
+### Miscellaneous
 
   *  Always use forward slashes (`/`) in file paths. (Stata allows backslashes (`\`) in file paths on Windows, but these cause trouble on non-Windows OS’s.)
 
@@ -138,16 +136,16 @@ GitHub repository. `save_data` replaces both `save` and `export delimited`, the 
 
   *  When the number of variables needed from a dataset is not too large, list the variables explicitly in the `use` command.
 
-### C
+## C
 
 
 C is a low level procedural programming language. C is very fast because it is very close to machine language, but because of that it is also much harder to program. C code is usually lengthy because C only does exactly what we tell it to do. There is no overhead; thus, we gain speed but lose a lot of the control and checking that other higher level programming languages do for us behind the scene. We should be especially careful in writing C code and we should try to follow the best practices. Of course as with any other language, we should always strive to write code using the most efficient algorithm, because when we say C is faster we mean to compare it to equivalent implementations in other languages. Other than our standard code manual, RPs should also pay attention to the followings principles for coding in C.
 
-#### Understand pointers
+### Understand pointers
 
 The pointer is one of the distinctive features of C and C++. Pointers are versatile and powerful, but their use can also lead to disasters. Before diving into C coding, one should understand pointers well - most of the other differences between C and other languages are mainly in the syntax. C pointers relate directly to how machine deals with memory allocation and complicated data structures such as matrices and strings. At the end of this C manual we provide a list of tutorials and references that can be very helpful in learning about pointers.
 
-#### Memory allocation for pointers
+### Memory allocation for pointers
 
 When we allocate memory to pointers we could either state only memory size or we could use `sizeof()` function to properly illustrate the type of this pointer. We should always prefer the latter for clarity purposes. Moreover, all pointers (for example a pointer to a double or a pointer to another pointer to an int) share the same size (4 bytes), so `sizeof(double *)` and `sizeof(int ***)` will both evaluate to 4. However, we need to choose the right declaration even though the wrong one will have the same effective consequence.
 
@@ -173,11 +171,11 @@ so that it is clear to any user what indeed the object `a[1]` is.
 
 To allocate memory, `mxMalloc()` is preferred to `mxCalloc()` when we do not need to initialize the pointer content to be 0. `mxCalloc()` performs `mxMalloc()`, and then initializes the pointer content. If we have multiple memory allocation inside a loop, `mxMalloc()` will be the more efficient choice. Also, `mxMalloc`/`mxCalloc`/`mxFree` is preferred over `malloc`/`calloc`/`free`, because the former group of functions allocates/deallocates memory space on the Matlab heap, therefore as soon as the script ends memory will be released automatically (to prevent memory leak). However, we should still always perform `mxFree` on pointers because (a) it is a good programming practice and (b) doing so generally makes the entire system runs more efficiently (excerpt from Matlab documentation on `mxFree`). More about memory clean-ups in the next point...
 
-#### Pay attention to memory allocation and clean-ups 
+### Pay attention to memory allocation and clean-ups 
 
 Dereferencing NULL pointers, attempting to access or alter memory the program does not own will cause segmentation fault. This is a fatal error in C code, one that is serious and can potentially harm the computer when protected memory space is accidentally altered. C pointers have to be allocated with memory space before being used, and after the program ends the memory space has to be freed. Imagine a simple script being called a million times by our project, and each time it eats up a few bytes of memory permanently because we did not free the memory space allocated to certain pointers. This is what we call a “memory leak” - an extremely bad programming practice (though using `mxMalloc`/`mxCalloc` instead of `malloc`/`calloc` could prevent such memory leak because Matlab automatically cleans up). Due to the above reasons, we should make memory allocation and cleaning as symmetric and transparent as possible. We should also check carefully after compiling C programs to make sure that all pointers are properly cleaned up. A quick-and-dirty way to do this is by calling the script a million times and monitor the memory usage of “matlab” in Windows Task Manager. A more methodological way is to use [`valgrind`](http://valgrind.org/), a very useful open-source tool (though no one in our lab has installed this tool and actually used it yet).
 
-#### Organize related variables into structures
+### Organize related variables into structures
 
 If we want to pass many related variables between functions, for clarity and efficiency purposes we should combine them into structures and pass the pointers to these structures. For example, if we want to pass the 3-D coordinates `(x, y, z)` of an object to the function `foo`, then
 
@@ -191,11 +189,11 @@ is clearer than
 void foo(...variable list..., double x, double y, double z);
 ```
 
-#### Pass pointers instead of arrays and structures 
+### Pass pointers instead of arrays and structures 
 
 When passing arrays and structures between functions, we should pass pointers of those arrays and structures as function inputs instead of the arrays and structures themselves. Pointers always take up 4 bytes, which is the smallest data type unit in C. Otherwise, C would create a copy of those arrays and structures within the function call and it affects both performance and memory space. In most other high-level languages, this is done automatically behind the scene.
 
-#### Explicitly declare constant pointer inputs
+### Explicitly declare constant pointer inputs
 
 Some pointer arguments of functions only serve as inputs and are not supposed to change during function calls. The standard C practice is to declare them as “const” so that the user will get error messagers if the values of these arguments are changed. This also helps differentiate between input and output pointer arguments. For example, one could write
 
@@ -203,11 +201,11 @@ Some pointer arguments of functions only serve as inputs and are not supposed to
 void foo(double *output, const double *>input);
 ```
 
-#### Declare private global variables and functions as static 
+### Declare private global variables and functions as static 
 
 For variables and functions that should only be accessed within the same script, we should declare them as `static` to prevent them from being accidentally accessed by outside scripts.
 
-#### Use macros skillfully 
+### Use macros skillfully 
 
 C allows users to define macros that basically serve as “search and replace” by the preprocessor within the code. For basic functions such as `min` and `max`, macros work better than functions because they do not require the overhead of invoking function calls. One could also use macros to do indexing so that the code could look cleaner (e.g. replace `data[j*nrows + i]` with `data[INDEX(i, j)]`). Macro names are commonly capitalized. The parentheses are important in macros, for example in the following indexing macro,
 
@@ -228,7 +226,7 @@ for(i=0; i<n; i++){ 
 }
 ```
 
-#### Header files 
+### Header files 
 
 The standard practice for coding in C is that header files should only contain declarations, but not the actual function definitions. Header files are used to link different C files together so that shared functions and data types are declared in one central location. By including a header file, the preprocessor will copy and paste all common declarations in place of the `\#include` command. A header file should not be included multiple times due to nested calls, and to prevent this, they should also always have an “include guard”. The template for “include guard” is the following:
 
@@ -240,7 +238,7 @@ The standard practice for coding in C is that header files should only contain d
 #endif
 ```
 
-#### Type and type conversion 
+### Type and type conversion 
 
 C requires variable types to be declared up front and unchanged during the course of the program. Thus, it is important to keep track of variable types. The best practice is to group variables with the same type in the same section of the declaration. For example:
 
@@ -267,7 +265,7 @@ if (d &gt; i) d = (double) i / 2;
 
 If i == 2, d will be assigned the correct value 2.5. Without typecasting, d will be assigned 2 instead.
 
-#### Memset, Memcpy and Memmove
+### Memset, Memcpy and Memmove
 
 Whenever possible, we should use `memset`, `memcopy`, and `memmove` instead of for loops. These functions are optimized in C and they can be used in very flexible ways. `memset` is particularly good when we want to set a block of data to 0. `memcopy` should be used to copy the content in an array to another array. `memmove` is similar to `memcopy`, but used when there is overlapping between the target and destination. Please see a good C reference for more details. Here is an example with memcopy instead of for loop:
 
@@ -282,7 +280,7 @@ memcpy(b, a, 100 * sizeof(a));
   // are the same as those pointed to by a
 ```
 
-#### Numerical precision
+### Numerical precision
 
 A good understanding of bit pattern representations of C data types are useful. For example, knowing that integers are in fact represented by binary numbers, we can see that `2 ^ n` can be represented by `1 << n`: shifting the bit 1 to the left n times. Not only is this method faster because it is a primitive action directly supported by the processor, but it also results in higher precision compared to `exp(2, n)` due to the latter evaluating to a double representation. Bitwise operators are thus important.
 
@@ -320,7 +318,7 @@ Note that by manually overriding the `/MD` flag with `/MT`, the compiler will cr
 cl : Command line warning D9025 : overriding ’/MD’ with ’/MT’ 
 ```
 
-#### Good references for C coding 
+### Good references for C coding 
 
   *  The [C Programming Language](http://net.pku.edu.cn/~course/cs101/2008/resource/The_C_Programming_Language.pdf) (by Kernighan and Ritchie, also known as the “K&R” book);
 
