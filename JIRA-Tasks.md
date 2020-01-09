@@ -99,4 +99,4 @@ The deliverable must contain enough information that another user could replicat
 
 - For each day that the Assignee does work on a task, it is required that they update JIRA. This should be in the form of both task comments and time-tracking work logs.
 
-Note, one can update their avatar by visiting https://ttecon.atlassian.net/secure/ViewProfile.jspa?name=USERNAME, replacing USERNAME with your username.
+Note, one can update their avatar by visiting https://ttecon.atlassian.net/secure/ViewProfile.jspa?name=USERNAME, replacing USERNAME with your username. Customized initials avatar can be created using [this online tool](https://google-avatar.herokuapp.com/).
