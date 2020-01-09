@@ -7,3 +7,4 @@
 * Coding Principles
   * [Code Style](https://github.com/ttecon/ra_manual/wiki/Code-Style)
   * [Reproducibility of Tables and Figures](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Tables-and-Figures)
+  * [Style Guides](https://github.com/ttecon/ra_manual/wiki/Style-Guides)
