@@ -1,12 +1,12 @@
 The following are the core tools we use in our projects. Individual Github repositories document their own requirements, including specific modules or libraries as well as software not listed here.
 
-### JIRA
+## JIRA
 
 We use JIRA to manage tasks and structure communication around projects. JIRA is used in professional software project management and can be a highly customized tool. The downside is that there are frequent changes to the interface. For an older introduction of JIRA, you can refer to [this user guide](https://confluence.atlassian.com/jira064/jira-user-s-guide-720416011.html). 
 
 Project-related work is broken down into [JIRA tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks).
 
-### Github & Git
+## Github & Git
 
 We store our project repositories on Github. We use the Git version control system to organize our code and data. We use Github wikis (like this one!) to store supplemental information related to our projects.
 
@@ -22,7 +22,7 @@ For deeper understanding, we strongly recommend that you read chapters 4-9 of th
 
 **Setup Steps:** [Install the Github desktop client and create a Github account](https://help.github.com/articles/set-up-git/). When you install the desktop client, be sure to click the button to install the Git command-line tools as well. Give your Github ID to a lab member who can give you permissions to the appropriate repositories.
 
-### Git LFS
+## Git LFS
 
 Git LFS is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause bad things to happen.
 
@@ -34,7 +34,7 @@ We use Dropbox to store files that are too big for Github (even with LFS), as we
 
 **Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a lab member to give you access to the Dropbox directories you will need for your project(s).
 
-### Research Computing Servers and the Command Line
+## Research Computing Servers and the Command Line
 
 In some cases, we have to store data on a secure server. For the BU Shared Computer Cluster, see their [quick start guide](https://www.bu.edu/tech/support/research/system-usage/scc-quickstart/).
 
@@ -43,7 +43,7 @@ A good command of the command line is helpful. See for example this [free tutori
 **Setup Steps:** Vim is included in any Unix/Linux system. For a set of useful Vim settings, refer to our [dotfiles](https://github.com/ttecon/dotfiles). Ask a lab member to give you access to any secure server you will need for your project(s).
 
 
-### Python
+## Python
 
 We use Python to control the running of code and for many other data building and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry and [one on economic modeling](https://python.quantecon.org) by Thomas J. Sargent and John Stachurski. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual.
 
@@ -53,24 +53,24 @@ We have developed some simple Python tools for managing the execution of code in
 
 **Setup Steps:** All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). You can also use [Anaconda|https://www.anaconda.com/distribution/] to manage your Python installation and packages.
 
-### LaTeX and LyX
+## LaTeX and LyX
 
 We use [LaTeX](https://www.latex-project.org/) for our projects and occasionally [LyX](https://www.lyx.org) for shorter documents. Note that you will need to install a TeX system such as MiKTeX on Windows or MacTex on Mac OS before installing the LyX software. 
 
 **Setup Steps:** [Install MacTeX for Mac](https://tug.org/mactex/mactex-download.html) or [Install MiKTeX for Windows](https://miktex.org/download). [Install LyX](https://www.lyx.org/Download).
 
-### R
+## R
 
 [R](https://www.r-project.org/) is one of the main statistical packages we use. Good resources for learning R are the [Analysis](http://swcarpentry.github.io/r-novice-gapminder/) and [Programming](http://swcarpentry.github.io/r-novice-inflammation/) tutorials from Software Carpentry. [R4DS](https://r4ds.had.co.nz/) is a great introduction to all stages of the data analysis pipeline. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses covering a wide range of topics; several introductory courses are free, while more advanced courses require a subscription. For a more advanced treatment of base R, see [Advanced R](https://adv-r.hadley.nz/), and for more information on producing R packages, see [R Packages](http://r-pkgs.had.co.nz/).
 
 **Setup Steps:** [Install R](https://cran.cnr.berkeley.edu/). [Install R Studio](https://www.rstudio.com/), an extremely useful integrated development environment. We do not recommend using Homebrew to install R.
 
-### Stata
+## Stata
 
 [Stata](https://www.stata.com/) is the other main statistical package we use. Some resources for learning Stata are the [UNC Population Center Tutorial](http://www.cpc.unc.edu/research/tools/data_analysis/statatutorial) and Christopher Baum's lecture [A Little Bit of Stata Programming Goes a Long Way](http://www.stata.com/meeting/11uk/baum.pdf).
 
 **Setup Steps:** Stata is commercial software and will be typically purchased / installed through your university.
 
-### Freely available programming books
+## Freely available programming books
 
 Please see this [repo by the Free Ebook Foundation](https://github.com/EbookFoundation/free-programming-books).
