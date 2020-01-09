@@ -20,7 +20,7 @@ Any commit that involves changes to code should happen immediately after running
 
 Commits of these types must follow complete runs of `make.py` with nothing commented out: (i) anything merged to `master`; (ii) any commit that defines a final task deliverable; (iii) the final commit before a pull request.
 
-Every commit must have a commit message whose first line has the form `TASK-X: Description of commit` where `TASK` is the JIRA project key and `X` is the task number (e.g., "PROJ-123: Add first appendix figure").
+Every commit must have a commit message whose first line has the form `TASK-X: Description of commit` where `TASK` is the JIRA project key and `X` is the task number (e.g., "PROJ-123: Add first appendix figure"). All our Github projects are synced with JIRA, which means that TASK-X in JIRA will pick up the commit in the `Development` section.
 
 Crafting good commit messages is crucial to the history of work on a project being clear and readable. They should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better). They should be written in sentence caps, use the imperative mood, and not end in a period ("PROJ-123 Revise abstract") not ("PROJ-123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
 
