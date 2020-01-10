@@ -28,7 +28,7 @@ Git LFS is a separate piece of software that allows Git to handle large files. W
 
 **Setup Steps:** [Install Git LFS](https://git-lfs.github.com/). Note that you only need to do step 1 under "Getting Started" at this point.
 
-### Dropbox
+## Dropbox
 
 We use Dropbox to store files that are too big for Github (even with LFS), as well as archives from pre-Github projects and other kinds of files that don't have a natural home in repositories.
 
