@@ -8,7 +8,7 @@ Project-related work is broken down into [JIRA tasks](https://github.com/ttecon/
 
 **Setup Steps:** Ask for an invitation to join our JIRA team and accept the invitation. You can login to our team's JIRA from https://ttecon.atlassian.net/.
 
-Note, you should update your full name after account creation. You can update your avatar by visiting https://ttecon.atlassian.net/secure/ViewProfile.jspa?name=USERNAME, replacing USERNAME with your username. Customized initials avatar can be created using [this online tool](https://google-avatar.herokuapp.com/).
+Note, you should update your full name after account creation. You can update your avatar by visiting https://ttecon.atlassian.net/secure/ViewProfile.jspa?name=USERNAME, replacing `USERNAME` with your username. Customized initials avatar can be created using [this online tool](https://google-avatar.herokuapp.com/).
 
 ## Github & Git
 
