@@ -51,7 +51,7 @@ Python currently exists in two different development streams, Python 2 (versions
 
 We have developed some simple Python tools for managing the execution of code in our repositories which are collected in the [`tt_make`](https://github.com/ttecon/tt_make) repository. You can learn more about these tools as you begin working with our repositories.
 
-**Setup Steps:** All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). You can also use [Anaconda|https://www.anaconda.com/distribution/] to manage your Python installation and packages.
+**Setup Steps:** All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). You can also use [Anaconda](https://www.anaconda.com/distribution/) to manage your Python installation and packages. We do not recommend using Homebrew to manage Python.
 
 ## LaTeX and LyX
 
