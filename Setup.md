@@ -4,7 +4,10 @@ The following are the core tools we use in our projects. Individual Github repos
 
 We use JIRA to manage tasks and structure communication around projects. JIRA is used in professional software project management and can be a highly customized tool. The downside is that there are frequent changes to the interface. For an older introduction of JIRA, you can refer to [this user guide](https://confluence.atlassian.com/jira064/jira-user-s-guide-720416011.html). 
 
-Project-related work is broken down into [JIRA tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks).
+Project-related work is broken down into [JIRA tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks). We use JIRA Cloud which is an online platform.
+
+**Setup Steps:** Ask for an invitation to join our JIRA team and accept the invitation. You can login to our team's JIRA from https://ttecon.atlassian.net/.
+
 
 ## Github & Git
 
