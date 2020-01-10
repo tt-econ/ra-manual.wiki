@@ -6,9 +6,9 @@ In some cases, we may use simpler workflows -- for example skipping the branch/m
 
 The assignee should create a new branch using `git branch` or `git checkout -b` on the command line, by clicking the "add branch" icon in the Github desktop client, or by creating the branch on the repository's Github page.
 
-The task branch should be named `taskXXX-description`, where `XX` is the JIRA task number and `description` is a version of the task title (e.g., `task123-update-appx-figures`). The description can be more compact than the task title itself but should be descriptive enough that other team members can understand what is being worked on in the branch.
+The task branch should be named `TASK-XXX-description`, where `TASK` is the JIRA project key and `XXX` is the JIRA task number and `description` is a version of the task title (e.g., `PROJ-123-update-appx-figures`). The description can be more compact than the task title itself but should be descriptive enough that other team members can understand what is being worked on in the branch.
 
-For complex tasks, additional branches can be made off of the main task branch. These should be named `taskXXX-description/sub-branch-description` (e.g., `task123-update-appx-figures/refactor`) These sub-task branches should be merged into the main task branch before the main task branch is merged back to the master branch.
+For complex tasks, additional branches can be made off of the main task branch. These should be named `TASK-XXX-description/sub-branch-description` (e.g., `PROJ-123-update-appx-figures/refactor`) These sub-task branches should be merged into the main task branch before the main task branch is merged back to the master branch.
 
 ## Commit
 
@@ -49,7 +49,7 @@ The job of the peer reviewer is to verify that:
 
 It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review. When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check. 
 
-All peer review comments should be made on the pull request itself, not on the original task. Revision to the code and other files in the repository as part of the peer-review process shall be made in the original task branch (`taskXXX_description`). The pull request will automatically track changes made in the branch.
+All peer review comments should be made on the pull request itself, not on the original task. Revision to the code and other files in the repository as part of the peer-review process shall be made in the original task branch (`TASK-XXX_description`). The pull request will automatically track changes made in the branch.
 
 ## Merge
 
