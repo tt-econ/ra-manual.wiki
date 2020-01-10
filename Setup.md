@@ -23,6 +23,8 @@ The book [Pro Git Second Edition](https://git-scm.com/book/en/v2/Getting-Started
 
 For deeper understanding, we strongly recommend that you read chapters 4-9 of the book [Version Control with Git, 2nd Edition](https://www.amazon.com/Version-Control-Git-collaborative-development-ebook/dp/B008Y4OR3A/ref=mt_kindle?_encoding=UTF8&me=&qid=1531951134). It provides a much more detailed ground-up explanation of how Git works and why. Many aspects of Git are confusing to newcomers, and understanding the underlying structure will make your work more efficient (and less frustrating!).
 
+Because we use [JIRA](https://github.com/ttecon/ra_manual/wiki/Setup#JIRA), we do not use Github issues.
+
 **Setup Steps:** [Install the Github desktop client and create a Github account](https://help.github.com/articles/set-up-git/). When you install the desktop client, be sure to click the button to install the Git command-line tools as well. Give your Github ID to a lab member who can give you permissions to the appropriate repositories.
 
 ## Git LFS
