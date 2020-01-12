@@ -32,7 +32,7 @@ The title of the pull request should be `PR for TASK-X: original_task_title` whe
 
 If a task requires peer review, the assignee should select the reviewer's from the pull request page on Github.
 
-The description / first comment of the pull request should begin with a line that says `Closes TASK-X` where `X` is the number the Github task number (e.g., "Closes PROJ-123"). Subsequent lines of the description can be used to provide instructions (if any) to the peer reviewer.
+The description / first comment of the pull request should begin with a line that says `#Submit TASK-X` where `X` is the number the Github task number (e.g., "#Submit PROJ-123"). Subsequent lines of the description can be used to provide instructions (if any) to the peer reviewer.
 
 The pull request should be assigned to the assignee of the original task.
 
