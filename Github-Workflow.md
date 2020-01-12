@@ -38,7 +38,7 @@ The pull request should be assigned to the assignee of the original task.
 
 ## Peer Review
 
-Any task that involves substantial changes to code should be peer-reviewed by at least one other lab member, typically an RA. It is ultimately up to the assignee's discretion whether or not to send the task for peer review.
+Any task that involves substantial changes to code should be peer-reviewed by at least one other team member, typically an RA. It is ultimately up to the assignee's discretion whether or not to send the task for peer review.
 
 The pull request description should @-reference the peer reviewer and provide instructions that define the scope of the peer review along with any information the reviewer will need to execute it efficiently.
 
