@@ -25,7 +25,7 @@ For deeper understanding, we strongly recommend that you read chapters 4-9 of th
 
 Because we use [JIRA](https://github.com/ttecon/ra_manual/wiki/Setup#JIRA), we do not use [Github issues](https://guides.github.com/features/issues/).
 
-**Setup Steps:** [Install the Github desktop client and create a Github account](https://help.github.com/articles/set-up-git/). When you install the desktop client, be sure to click the button to install the Git command-line tools as well. Give your Github ID to a lab member who can give you permissions to the appropriate repositories.
+**Setup Steps:** [Install the Github desktop client and create a Github account](https://help.github.com/articles/set-up-git/). When you install the desktop client, be sure to click the button to install the Git command-line tools as well. Give your Github ID to a team member who can give you permissions to the appropriate repositories.
 
 ## Git LFS
 
@@ -37,7 +37,7 @@ Git LFS is a separate piece of software that allows Git to handle large files. W
 
 We use Dropbox to store files that are too big for Github (even with LFS), as well as archives from pre-Github projects and other kinds of files that don't have a natural home in repositories.
 
-**Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a lab member to give you access to the Dropbox directories you will need for your project(s).
+**Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a team member to give you access to the Dropbox directories you will need for your project(s).
 
 ## Research Computing Servers and the Command Line
 
@@ -45,7 +45,7 @@ In some cases, we have to store data on a secure server. For the BU Shared Compu
 
 A good command of the command line is helpful. See for example this [free tutorial](http://linuxcommand.org/lc3_learning_the_shell.php). On the command line, you will need to use a command-line-based text editor. This [interactive Vim tutorial](https://www.openvim.com/) is a good introduction.
 
-**Setup Steps:** Vim is included in any Unix/Linux system. For a set of useful Vim settings, refer to our [dotfiles](https://github.com/ttecon/dotfiles). Ask a lab member to give you access to any secure server you will need for your project(s).
+**Setup Steps:** Vim is included in any Unix/Linux system. For a set of useful Vim settings, refer to our [dotfiles](https://github.com/ttecon/dotfiles). Ask a team member to give you access to any secure server you will need for your project(s).
 
 
 ## Python
