@@ -33,17 +33,13 @@ Git LFS is a separate piece of software that allows Git to handle large files. W
 
 **Setup Steps:** [Install Git LFS](https://git-lfs.github.com/). Note that you only need to do step 1 under "Getting Started" at this point.
 
-## Dropbox
-
-We use Dropbox to store files that are too big for Github (even with LFS), as well as archives from pre-Github projects and other kinds of files that don't have a natural home in repositories.
-
-**Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a team member to give you access to the Dropbox directories you will need for your project(s).
-
-## Research Computing Servers and the Command Line
+## Research Computing Servers, Network Drives, and the Command Line
 
 In some cases, we have to store data on a secure server. For the BU Shared Computer Cluster, see their [quick start guide](https://www.bu.edu/tech/support/research/system-usage/scc-quickstart/).
 
 A good command of the command line is helpful. See for example this [free tutorial](http://linuxcommand.org/lc3_learning_the_shell.php). On the command line, you will need to use a command-line-based text editor. This [interactive Vim tutorial](https://www.openvim.com/) is a good introduction.
+
+If we use the BU server simply to store large shared data that are not sensitive, the code itself can be run on a personal computer. The data can still be accessed as a shared network drive which BU SCC provides [instructions](https://www.bu.edu/tech/support/remote/ad/) for.
 
 **Setup Steps:** Vim is included in any Unix/Linux system. For a set of useful Vim settings, refer to our [dotfiles](https://github.com/ttecon/dotfiles). Ask a team member to give you access to any secure server you will need for your project(s).
 
