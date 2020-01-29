@@ -28,11 +28,11 @@ Crafting good commit messages is crucial to the history of work on a project bei
 
 When work on a task is complete, the assignee should create a pull request by selecting the task branch on the `code` tab of the repository's Github page then clicking `New Pull Request`. 
 
-The title of the pull request should be `PR for TASK-X: Original task title` where `TASK` is the JIRA project key and `X` is the task number (e.g., "PR for PROJ-123: Update appendix figures").
+The title of the pull request should be `TASK-X: Original task title` where `TASK` is the JIRA project key and `X` is the task number (e.g., "PROJ-123: Update appendix figures").
 
 If a task requires peer review, the assignee should select the reviewer's from the pull request page on Github.
 
-The description / first comment of the pull request should begin with a line that says `#Submit TASK-X` where `X` is the number the Github task number (e.g., "#Submit PROJ-123"). Subsequent lines of the description can be used to provide instructions (if any) to the peer reviewer.
+We use JIRA to track communication and will leave the GitHub pull request thread blank. Instead of using the GitHub pull request thread, the assignee should submit the task on JIRA and add a comment explaining what the reviewer should look for.
 
 The pull request should be assigned to the assignee of the original task.
 
@@ -40,7 +40,7 @@ The pull request should be assigned to the assignee of the original task.
 
 Any task that involves substantial changes to code should be peer-reviewed by at least one other team member, typically an RA. It is ultimately up to the assignee's discretion whether or not to send the task for peer review.
 
-The pull request description should @-reference the peer reviewer and provide instructions that define the scope of the peer review along with any information the reviewer will need to execute it efficiently.
+The JIRA comment about the pull request should @-reference the peer reviewer if not the reporter and provide instructions that define the scope of the peer review along with any information the reviewer will need to execute it efficiently.
 
 The job of the peer reviewer is to verify that:
    *  The deliverable is clear, complete, and conforms to the standards
@@ -49,7 +49,7 @@ The job of the peer reviewer is to verify that:
 
 It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review. When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check. 
 
-All peer review comments should be made on the pull request itself, not on the original task. Revision to the code and other files in the repository as part of the peer-review process shall be made in the original task branch (`TASK-XXX-description`). The pull request will automatically track changes made in the branch.
+All peer review comments should be made on the original JIRA task. Revision to the code and other files in the repository as part of the peer-review process shall be made in the original task branch (`TASK-XXX-description`). The pull request will automatically track changes made in the branch.
 
 ## Merge
 
