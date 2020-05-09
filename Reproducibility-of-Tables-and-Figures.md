@@ -1,6 +1,6 @@
 ## Hard-coded values
 
-To facilitate reproducibility, figures and tables should always be generated programmatically and never include hard-coded values. The `tablefill` package of `tt_make` is a useful tool to help create complex tables.
+To facilitate reproducibility, figures and tables should always be generated programmatically and never include hard-coded values. The `tablefill` package of `ttmake` is a useful tool to help create complex tables.
 
 ## In-text values
 
@@ -46,7 +46,7 @@ Include the value as a TeX macro.
 
 ### Method 2
 
-Use the `textfill` package of `tt_make`. Method 2 should only be used for particularly complicated instances of text.
+Use the `textfill` package of `ttmake`. Method 2 should only be used for particularly complicated instances of text.
 
 ### Comments
 
