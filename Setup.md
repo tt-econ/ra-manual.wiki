@@ -56,7 +56,7 @@ We have developed some simple Python tools for managing the execution of code in
 
 ## LaTeX and LyX
 
-We use [LaTeX](https://www.latex-project.org/) for our projects and occasionally [LyX](https://www.lyx.org) for shorter documents. Note that you will need to install a TeX system such as MiKTeX or TeX Live on Windows and MacTex on Mac OS before installing the LyX software. 
+We use [LaTeX](https://www.latex-project.org/) for our projects and occasionally [LyX](https://www.lyx.org) for shorter documents. Note that you will need to install a TeX system such as MiKTeX or TeX Live on Windows and MacTeX on Mac OS before installing the LyX software. 
 
 **Setup Steps:** [Install MacTeX for Mac](https://tug.org/mactex/mactex-download.html), [Install MiKTeX for Windows](https://miktex.org/download), or [Install TeX Live for Windows](https://www.tug.org/texlive/acquire-netinstall.html). [Install LyX](https://www.lyx.org/Download).
 
