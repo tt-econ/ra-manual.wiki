@@ -51,7 +51,3 @@ Use the `textfill` package of `ttmake`. Method 2 should only be used for particu
 ### Comments
 
 In cases where including a hard-coded value in-text is unavoidable, include a red LaTeX [comment] for fact-checking. Yellow LyX comments should be used for comments between coauthors to be resolved and deleted.
-
-## Export figures
-
-Figures should always be exported in a high-quality format such as EPS or PDF. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
