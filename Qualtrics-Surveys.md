@@ -41,3 +41,25 @@ All Qualtrics surveys should have the following components:
 - Ask the same *required* question at two separate points of the survey. Try to use a simple multiple-choice question that people can easily answer. For example, their job title or their team size.
 
 - Use the [Response Quality feature](https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/response-quality-functionality/) which automatically flags responses based on a number of criteria. The results are in the [Response Quality report](https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/response-quality-functionality/#ViewingResponseQuality).
+
+## Implementation resources
+
+We usually distribute Qualtrics surveys through [MTurk](https://www.mturk.com) or [Prolific](https://www.prolific.co).
+
+### MTurk:
+
+- [How to Pay Bonuses in Bulk on Amazon Mechanical Turk (MTurk) for Mac Users](https://www.appstate.edu/~mcevoydm/BulkBonusMTurk.pdf)
+
+- [Guide to running MTurk experiments](https://docs.google.com/document/d/17HgAWTeI6qZl8vzXzXXjQFKFTDcrR_ggbuP0eYqK2EE/edit)
+
+- [Best practices for managing Workers in follow-up surveys or longitudinal studies](https://blog.mturk.com/tutorial-best-practices-for-managing-workers-in-follow-up-surveys-or-longitudinal-studies-4d0732a7319b)
+
+### Prolific
+
+Some of the above guides should apply to Prolific as well. Additionally, Prolific provides its own resources.
+
+- [Improve data quality](https://blog.prolific.co/how-to-improve-your-data-quality/)
+
+- [Qualtrics integration](https://researcher-help.prolific.co/hc/en-gb/articles/360009224113-Qualtrics-Integration-Guide)
+
+- [Set up longitudinal/multi-part study](https://researcher-help.prolific.co/hc/en-gb/articles/360009222733-How-do-I-set-up-a-longitudinal-multi-part-study-)
