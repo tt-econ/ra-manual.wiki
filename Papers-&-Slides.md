@@ -10,10 +10,60 @@ We use data visualization to help uncover and exhibit patterns in data and to co
 
 ## Styles
 
+### Systems
+
 - We use LaTeX and BibTeX and compile with `latexmk` with the `-lualatex` option to use the LuaLaTeX engine for better font support.
 
 - We use the [AEA bib style](https://github.com/wschpero/resources/blob/master/bibtex/aea-bibtex.md).
 
+- We use tbib](https://www.overleaf.com/learn/latex/Bibliography_management_with_natbib).
+
 - The [`template`](https://github.com/ttecon/template/tree/master/lib/latex) provides our LaTeX style files and definitions.
 
 - We aim to make values in tables and in-line text reproducible--see [Reproducibility of Values in Papers](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Values-in-Papers).
+
+
+### Specific styles
+
+For style questions not explicitly addressed here, we will follow the AER. For those not addressed by the AER, we will follow the CMOS. 
+
+- Except where noted below, we use a "conversational" rule to decide where to put commas. There is no need to flag commas to be added or subtracted unless there is a clear typo or a significant issue of clarity or ambiguity.
+
+- References to numbered tables, figures, figure panels, sections, and appendixes should be capitalized: “See Table 3” not “See table 3.”
+
+- References to numbered equations should be lowercase and put the equation number in parentheses: "See equation (3)" not "See Equation (3)".
+
+- Use “serial comma”: “apples, pears, and bananas” not “apples, pears and bananas.”
+
+- No commas before years in parenthetical references: “(Thakral and Tô 2021)” not “(Thakral and Tô, 2021).”
+
+- Use “et al.” for references to papers with four or more authors.
+
+- Separate multiple references in parenthetical references with semicolons not commas: “(Thakral and Tô 2021; Tô 2022)” not “(Thakral and Tô 2021, Tô 2022)”
+
+- No nested parentheses in parenthetical references: "Some authors (e.g., Thakral and Tô 2010)..." not "Some authors (e.g., Thakral and Tô (2010))..."
+
+- Possessive apostrophe before parenthetical reference: "Thakral's (2022) approach" not "Thakral (2022)'s approach"
+
+- Use numerals for numbers >=10 (“increases 10 percentage points”) and write out numbers <10 (“increases nine percentage points”). This rule should be broken when necessary to maintain parallelism (“with 3, 12, and 100 observations respectively” not “with three, 12, and 100 observations respectively”).
+
+- Titles of sections and subsections, tables, and figures, are written in “title caps” (e.g., "Main Results" not "Main results").
+
+- Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
+
+- The “references” section of the online appendix should include only those references cited in the online appendix but not cited in the body of the paper.
+
+- Mathematical symbols and equations introduced mid-sentence should not be introduced with commas (e.g., "We define an indicator for treatment d_i ...", not "We define an indicator for treatment, d_i, ...").
+
+### LaTeX citation commands
+
+Most of the citation rules above will be enforced with the right LaTeX citation commands with [Natbib](https://www.overleaf.com/learn/latex/Bibliography_management_with_natbib)
+
+command 	|description
+----------------|----------------
+\citet{}	|Textual citation
+\citep{}	|Parenthetical citation
+\citet*{}	|Same as \citet but if there are several authors, all names are printed
+\citep*{}	|The same as \citep but if there are several authors, all names are printed
+\citeauthor{}	|Prints only the name of the authors(s)
+\citeyear{}	|Prints only the year of the publication.
