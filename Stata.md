@@ -105,7 +105,7 @@ there is no way to tell what are the inputs and outputs to the `prepare_data`, `
 
   *  Always use forward slashes (`/`) in file paths. (Stata allows backslashes (`\`) in file paths on Windows, but these cause trouble on non-Windows OS’s.)
 
-  *  Always start each file with a Stata version statement, e.g., `version 17`, and call `preliminaries` in [`ttstata`](http://github.com/ttecon/ttstata) to set the seed and turn name abbreviation off among other preparation steps.
+  *  Always start each file with a Stata version statement, e.g., `version 17`, and call `preliminaries` (from [`ttstata`](http://github.com/ttecon/ttstata)) to set the seed and turn name abbreviations off among other preparation steps.
 
   *  Use `preserve`/`restore` sparingly. Excessive use can make code hard to follow; explicitly saving and opening data files is often better.
 
