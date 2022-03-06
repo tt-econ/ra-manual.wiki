@@ -16,7 +16,7 @@ We use data visualization to help uncover and exhibit patterns in data and to co
 
 - We use the [AEA bib style](https://github.com/wschpero/resources/blob/master/bibtex/aea-bibtex.md).
 
-- We use tbib](https://www.overleaf.com/learn/latex/Bibliography_management_with_natbib).
+- We use [Natbib](https://www.overleaf.com/learn/latex/Bibliography_management_with_natbib).
 
 - The [`template`](https://github.com/ttecon/template/tree/master/lib/latex) provides our LaTeX style files and definitions.
 
