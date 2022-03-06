@@ -47,23 +47,31 @@ For style questions not explicitly addressed here, we will follow the AER. For t
 
 - Use numerals for numbers >=10 (“increases 10 percentage points”) and write out numbers <10 (“increases nine percentage points”). This rule should be broken when necessary to maintain parallelism (“with 3, 12, and 100 observations respectively” not “with three, 12, and 100 observations respectively”).
 
-- Titles of sections and subsections, tables, and figures, are written in “title caps” (e.g., "Main Results" not "Main results").
+- Titles of sections are written in “title caps” (e.g., "Main Results" not "Main results").
 
-- Axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
+- Subsections, tables, figures, axis labels, row and column headers in tables, etc. should only have the first word capitalized (e.g., “Log population” not “Log Population”)
 
 - The “references” section of the online appendix should include only those references cited in the online appendix but not cited in the body of the paper.
 
 - Mathematical symbols and equations introduced mid-sentence should not be introduced with commas (e.g., "We define an indicator for treatment d_i ...", not "We define an indicator for treatment, d_i, ...").
 
+### LaTeX reference commands
+
+- We use [`cleveref`](https://ctan.org/pkg/cleveref?lang=en) and commands `Cref` (capitalize first letter) and `cref` (lowercase first letter) to reference tables, figures, equations, sections/subsections. This package can distinguish what type of object is being referenced, and therefore you do not need to write that down.
+
+- We label different types of objects differently:
+
+object 	        |prefix
+----------------|----------------
+equation	|eq:
+table   	|tab:
+figure	        |fig:
+section 	|sec:
+subsection	|subsec:
+subsubsection	|subsubsec:
+appendix	|app:
+
+
 ### LaTeX citation commands
 
-Most of the citation rules above will be enforced with the right LaTeX citation commands with [Natbib](https://www.overleaf.com/learn/latex/Bibliography_management_with_natbib)
-
-command 	|description
-----------------|----------------
-\citet{}	|Textual citation
-\citep{}	|Parenthetical citation
-\citet*{}	|Same as \citet but if there are several authors, all names are printed
-\citep*{}	|The same as \citep but if there are several authors, all names are printed
-\citeauthor{}	|Prints only the name of the authors(s)
-\citeyear{}	|Prints only the year of the publication.
+Most of the citation rules above will be enforced with the right LaTeX citation commands with [Natbib](https://mirrors.rit.edu/CTAN/macros/latex/contrib/natbib/natnotes.pdf)
