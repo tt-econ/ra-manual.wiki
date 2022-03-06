@@ -23,10 +23,11 @@ All Qualtrics surveys should have the following components:
 
 - A [honeypot](https://about.gitlab.com/handbook/engineering/ux/qualtrics/)
 
-- All questions should have "Force response" on
+- All questions should have "Force response" on.
   - One possible exception is when we ask an end-of-survey feedback open-ended question.
 
-- All questions should have a clear name (not `Q[XX]`)
+- All questions should have a clear name (not `Q[XX]`).
+  - Recall that this name will be the variable name when we process the data
 
 - A timer for every page: The timer should be named `timer_[page name]` to connect it to the appropriate page.
 
@@ -34,11 +35,11 @@ All Qualtrics surveys should have the following components:
 
 - Enable all [fraud detection features](https://www.qualtrics.com/support/survey-platform/survey-module/survey-checker/fraud-detection/): Prevent multiple submissions, Bot detection, Security scan monitor, and RelevantID.
 
-- Add a *required* choice question that checks respondent's attention and logic. For example, directly state which answer they should choose or ask which year it is.
+- Add a **required** choice question that checks respondent's attention and logic. For example, directly state which answer they should choose or ask which year it is.
 
 - Add illogical options to multiple-choice questions. For example, in the question “Which of these tools do you use for code review?” add an illogical option like `[ ] Tanuki Code`.
 
-- Ask the same *required* question at two separate points of the survey. Try to use a simple multiple-choice question that people can easily answer. For example, their job title or their team size.
+- Ask the same **required** question at two separate points of the survey. Try to use a simple multiple-choice question that people can easily answer. For example, their age or education.
 
 - Use the [Response Quality feature](https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/response-quality-functionality/) which automatically flags responses based on a number of criteria. The results are in the [Response Quality report](https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/response-quality-functionality/#ViewingResponseQuality).
 
@@ -63,3 +64,7 @@ Some of the above guides should apply to Prolific as well. Additionally, Prolifi
 - [Qualtrics integration](https://researcher-help.prolific.co/hc/en-gb/articles/360009224113-Qualtrics-Integration-Guide)
 
 - [Set up longitudinal/multi-part study](https://researcher-help.prolific.co/hc/en-gb/articles/360009222733-How-do-I-set-up-a-longitudinal-multi-part-study-)
+
+- Prolific has its own guidelines for "fair" attention checks and explains its [policy](https://researcher-help.prolific.co/hc/en-gb/articles/360009223553-Prolific-s-Attention-and-Comprehension-Check-Policy) on its website.
+  - Even when we do not remove users who violate other types of attention checks, we should be mindful to only use the ones that Prolific approves given the expectations of their subjects.
+  - This includes making sure that attention checks that ask for demographics information should correspond to the exact wording in Prolific demographics questions, and that they should not span across two different screens.
