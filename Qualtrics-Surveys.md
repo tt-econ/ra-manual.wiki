@@ -31,6 +31,8 @@ All Qualtrics surveys should have the following components:
 
 - A timer for every page: The timer should be named `timer_[page name]` to connect it to the appropriate page.
 
+- Individually randomly generated Completion Code should all have the same format: Starting with "T7" and ending with the letter T, with 7 digits in between.
+
 ## Security features
 
 - Enable all [fraud detection features](https://www.qualtrics.com/support/survey-platform/survey-module/survey-checker/fraud-detection/): Prevent multiple submissions, Bot detection, Security scan monitor, and RelevantID.
@@ -62,6 +64,8 @@ Some of the above guides should apply to Prolific as well. Additionally, Prolifi
 - [Improve data quality](https://blog.prolific.co/how-to-improve-your-data-quality/)
 
 - [Qualtrics integration](https://researcher-help.prolific.co/hc/en-gb/articles/360009224113-Qualtrics-Integration-Guide)
+  - Prolific suggests to use their pre-generated code as Completion Code for all subjects in the same survey. However, this may cause subjects to share this information.
+  - Instead, we will still use our own individually generated ID as the Completion Code (see above).
 
 - [Set up longitudinal/multi-part study](https://researcher-help.prolific.co/hc/en-gb/articles/360009222733-How-do-I-set-up-a-longitudinal-multi-part-study-)
 
