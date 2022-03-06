@@ -160,7 +160,7 @@ multiplier --; divisor ++;
 
 Notice that alternating multiplying and dividing makes sure that we do not calculate n! which can potentially be a very large number resulting in overflow before the divisions even take place. Similarly, we do not divide first, resulting in numbers that are essentially 0 with machine precision.
 
-#### Compiling C code into MEX files for Matlab use
+### Compiling C code into MEX files for Matlab use
 
 When compiling C code into MEX files, Visual Studio by default uses the `/MD` flag, such that `MSVCR100.dll` will be required for the program to run. `MSVCR100.dll` is a system package that only comes with the Visual Studio SDK installation. For this reason, we override the `/MD` flag with `/MT` when compiling C code, so that `MSVCR100.dll` is loaded as part of the compiled program and is no longer required for the execution of the program. To do this, we feed the code `COMPFLAGS=\$COMPFLAGS /MT` as an option to the `mex` Matlab command.
 
