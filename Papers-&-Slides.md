@@ -2,7 +2,8 @@
 
 We use data visualization to help uncover and exhibit patterns in data and to communicate information to our audiences. Every visualization—graph, map, or image—you create should be easy to interpret and follow the guidelines in [Schwabish 2014](http://www.jstor.org/stable/43193723?seq=1#page_scan_tab_contents). 
 
-- Plots should always be exported in a high quality format such as EPS or PDF. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
+- Plots should always be exported in a high quality format such as EPS or PDF, but PDF is preferred and should be the default. 
+  - To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
 
 - Plots are preferably produced using R's [ggplot2](https://ggplot2-book.org) (see [here](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/) or a tutorial). We use `theme_tt()` provided in [`ttr`](https://github.com/ttecon/ttr) package to format plots.
 
@@ -16,7 +17,7 @@ We use data visualization to help uncover and exhibit patterns in data and to co
 
 - We use the [AEA bib style](https://github.com/wschpero/resources/blob/master/bibtex/aea-bibtex.md).
 
-- We use [Natbib](https://www.overleaf.com/learn/latex/Bibliography_management_with_natbib).
+- We use [Natbib](https://ctan.org/pkg/natbib?lang=en).
 
 - The [`template`](https://github.com/ttecon/template/tree/master/lib/latex) provides our LaTeX style files and definitions.
 
