@@ -20,7 +20,7 @@ We use data visualization to help uncover and exhibit patterns in data and to co
 
 - The [`template`](https://github.com/ttecon/template/tree/master/lib/latex) provides our LaTeX style files and definitions.
 
-- We aim to make values in tables and in-line text reproducible--see [Reproducibility of Values in Papers](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Values-in-Papers).
+- We aim to make values in tables and in-line text reproducible—see [Reproducibility of Values in Papers](https://github.com/ttecon/ra_manual/wiki/Reproducibility-of-Values-in-Papers).
 
 
 ### Specific styles
