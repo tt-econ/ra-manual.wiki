@@ -5,7 +5,7 @@
   * [JIRA Tasks](https://github.com/ttecon/ra_manual/wiki/JIRA-Tasks)
   * [Github Workflow](https://github.com/ttecon/ra_manual/wiki/Github-Workflow)
 * Coding Principles
-  * [Code Style](https://github.com/ttecon/ra_manual/wiki/Code-Style)
+  * [Code Styles](https://github.com/ttecon/ra_manual/wiki/Code-Styles)
     * [Python](https://github.com/ttecon/ra_manual/wiki/Python)
     * [R](https://github.com/ttecon/ra_manual/wiki/R)
     * [Stata](https://github.com/ttecon/ra_manual/wiki/Stata)
