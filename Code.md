@@ -1,17 +1,25 @@
+We store code in git repositories. The current [template](http://github.com/ttecon/template) we use for our repositories is here. The [Wiki](https://github.com/ttecon/template/wiki) for the template summarizes the detailed procedures we follow for organizing and running repositories.
 
-This section contains lab-specific code-style rules that go beyond the general discussion in *Code and Data*.
+A few key principles from the template:
 
-### Be a good code citizen
+- Repositories are organized into self-contained modules
+- Each module can be run independently, declares its inputs and external dependencies, and clearly separates inputs from outputs
+- Each module has a make script that runs its steps from beginning to end
+- The make script must be run to completion before any commit or merge to master/main
+
+## Be a good code citizen
 
 Team members should take the time to improve code they are modifying or extending even if they did not write it themselves. A core of good code plus a long series of edits and accretions equals bad code. The problem is that the logical structure that made sense for the program when it was small no longer makes sense as it grows. It is critical to regularly look at the program as a whole and improve the logical structure through reorganization and abstraction. Programmers call this “refactoring.” Even if your immediate task only requires modifying a small part of a program, we encourage you to take the time to improve the program more broadly. At a minimum, you should guarantee that the code quality of the program overall is at least as good as it was when you started. A resource on how to implement refactoring can be found [here](https://refactoring.guru/refactoring/).
 
-### Keep it short
+## Keep it short
 
 No line of code should be more than 100 characters long. All languages we work in allow you to break a logical line across multiple lines on the page (e.g, using `///` in Stata or `...` in Matlab). You may want to set your editor to show a “margin” at 100 characters.
 
 Functions should not typically be longer than 200 lines.
 
-### Use white space and indents to make code scannable
+Use code organization, functions, and variable names to make code self-explanatory. Do not rely on excessive commenting, which can be easily outdated. Comments should be reserved to clarify the logic behind code decisions when not apparent.
+
+## Use white space and indents to make code scannable
 
 Carriage returns should separate blocks of related commands. Major sections of code can be separated with two carriage returns.
 
@@ -83,7 +91,7 @@ dragons               = 25;
 other_animals         = 5;
 ```
 
-### Order functions for linear reading
+## Order functions for linear reading
 
 Remember to order functions for linear reading. E.g.,
 
@@ -102,34 +110,12 @@ function func_2
 
 The alternative ordering would be by function hierarchy: `main`, `func_I`, `func_II`, `func_1`, `func_2`. This arrangement makes the levels at which the different functions live clearer but is harder to read linearly. It is possible that a script is so long, and has so many levels of functional hierarchy, that nobody would ever read it linearly. In this case, one could argue that arranging by level makes more sense. But the correct response, in this case, is usually to break the script into multiple files and preserver the property that each individual file can be read beginning-to-end.
 
+## Style guides
 
-### Object Oriented Programming
+We use a 4-space indentation standard for code editors.
 
-
-Use overriding methods instead of switches where appropriate.
-
-For most projects, we use object-oriented programming (OOP). In this paradigm, we define classes of objects which have associated properties and methods. Instead of, say, creating several separate variables and defining a function to operate on them, we can define an object class that has the variables as properties and the function as a method. We can also define subclasses, which inherit all the properties and methods of the superclass except those explicitly changed in the subclass file.
-
-There are several reasons why we might want to use OOP. One reason is that creating classes and subclasses is a much clearer way of coding a model with several different variants than writing a program with a lot of if/else switches.
-
-For example, suppose we have a class Model with a method DrawRandVar which draws a random variable from a certain distribution. Suppose that usually we want the variable to be drawn from the standard normal distribution, but we also want to look at results that require it to be drawn from a uniform distribution. We could code this as an option switch:
-
-```{.R}
-function draw = DrawRandVar(obj, option) 
-    if option == ’uniform’ 
-        draw = rand;
-    else 
-        draw = randn;
-    end
-end
-```
-
-However, we could also create a subclass UniformModel of the class Model which contains the overriding method:
-
-```{.R}
-function draw = DrawRandVar(obj) 
-    draw = rand;
-end
-```
-
-If you are working with a model coded in OOP, you should think carefully about whether to include switches or write subclasses with overriding methods. Code with lots of switches can become harder to follow and parse and creates a false sense of generality. For example, if we add an option switch to this method we may need to add it to others to make the model consistent; this would be easier to achieve using a subclass. Furthermore, switches are checked every time a method is called, unnecessarily increasing the computational cost of running the method.
+Language-specific style guides:
+- [Python](https://github.com/ttecon/ra_manual/wiki/Python)
+- [R](https://github.com/ttecon/ra_manual/wiki/R)
+- [Stata](https://github.com/ttecon/ra_manual/wiki/Stata)
+- [C](https://github.com/ttecon/ra_manual/wiki/C)
