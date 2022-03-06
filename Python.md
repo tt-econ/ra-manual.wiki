@@ -1,6 +1,6 @@
 We follow Python's style guide [PEP 8](https://www.python.org/dev/peps/pep-0008/#programming-recommendations).
 
-For Python packages, we use automatic documentation with [Sphinx](https://www.sphinx-doc.org/en/master/) through the Python docstrings, and automating the updating process with [GitHub Actions](https://docs.github.com/en/actions). See [ttmake package](http://github.com/ttecon/ttmake) for an example.
+For Python packages, we use automatic documentation with [Sphinx](https://www.sphinx-doc.org/en/master/) through the Python docstrings, and automating the updating process with [GitHub Actions](https://docs.github.com/en/actions). See [`ttmake`](http://github.com/ttecon/ttmake) for an example.
 
 Supplemental resources:
 
