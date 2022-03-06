@@ -80,4 +80,6 @@ Please see this [repo by the Free Ebook Foundation](https://github.com/EbookFoun
 
 ### Text editor
 
-We strongly recommend [Visual Studio Code](https://code.visualstudio.com/) as a text editor. With the right extensions, it can serve as a useful IDE for many programming languages, including [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python), [LaTeX](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop), [Julia](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia), [Stata](https://marketplace.visualstudio.com/items?itemName=Yeaoh.stataRun), and others. It also works well with Git through [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens).
+We strongly recommend [Visual Studio Code](https://code.visualstudio.com/) as the text editor of choice. 
+
+With the right extensions, it can serve as a useful IDE for many programming languages, including [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python), [LaTeX](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop), [Julia](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia), [Stata](https://marketplace.visualstudio.com/items?itemName=Yeaoh.stataRun), and others. It also works well with Git through [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens).
