@@ -41,7 +41,7 @@ All Qualtrics surveys should have the following components:
 
 - Add illogical options to multiple-choice questions. For example, in the question “Which of these tools do you use for code review?” add an illogical option like `[ ] Tanuki Code`.
 
-- Ask the same **required** question at two separate points of the survey. Try to use a simple multiple-choice question that people can easily answer. For example, their age or education.
+- Ask the same **required** question at two separate points of the survey. Try to use a simple multiple-choice question that people can easily answer. For example, their education or number of children.
 
 - Use the [Response Quality feature](https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/response-quality-functionality/) which automatically flags responses based on a number of criteria. The results are in the [Response Quality report](https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/response-quality-functionality/#ViewingResponseQuality).
 
