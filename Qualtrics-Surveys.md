@@ -8,6 +8,8 @@
 
 - It is important to take the survey multiple times yourself to catch any quality concerns.
 
+- Variable names and variable values should be sensible, and consistent, to ensure the code does not have to change.
+
 - See some suggestions from [GitLab](https://about.gitlab.com/handbook/engineering/ux/qualtrics/), some of which are covered below.
 
 
@@ -28,8 +30,13 @@ All Qualtrics surveys should have the following components:
 
 - All questions should have a clear name (not `Q[XX]`).
   - Recall that this name will be the variable name when we process the data
+  - Make sure to check that there's no typo, or we will be stuck with typos in variable names in the code
 
-- A timer for every page: The timer should be named `timer_[page name]` to connect it to the appropriate page.
+- Recoded values should be sensible. 
+  - When a value is added or removed, the recoded values may no longer go in order.
+  - One should [reset the recoded values](https://www.qualtrics.com/support/survey-platform/survey-module/question-options/recode-values/#ResetRecodeValues) at the end of an edit and go over all of them to check that they make sense.
+
+- A timer for every page: The timer should be named `timer_[page name]` to connect it to the appropriate page. Note that a block may contain several pages, depending on where the "Page breaks" are allocated.
 
 - Individually randomly generated Completion Code should all have the same format: For example, all start with "T7" and end with the letter T, with 7 digits in between.
 
