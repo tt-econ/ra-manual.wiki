@@ -10,7 +10,7 @@
 
 - Variable names and variable values should be sensible, and consistent, to ensure the code does not have to change.
 
-- See some suggestions from [GitLab](https://about.gitlab.com/handbook/engineering/ux/qualtrics/), some of which are covered below.
+- See some suggestions from [GitLab](https://handbook.gitlab.com/handbook/product/ux/ux-research/surveys/qualtrics/), some of which are covered below.
 
 
 ## Components required
@@ -23,7 +23,7 @@ All Qualtrics surveys should have the following components:
   - In the Consent question, "I do not consent" is presented first, and "I consent" is presented second.
   - In this block, also include a "Meta info" question to record the user's browser info. Call this question `browser_info`.
 
-- A [honeypot](https://about.gitlab.com/handbook/engineering/ux/qualtrics/)
+- A [honeypot](https://handbook.gitlab.com/handbook/product/ux/ux-research/surveys/qualtrics/)
 
 - All questions should have "Force response" on.
   - One possible exception is when we ask an end-of-survey feedback open-ended question.
