@@ -36,7 +36,7 @@ All Qualtrics surveys should have the following components:
   - When a value is added or removed, the recoded values may no longer go in order.
   - One should [reset the recoded values](https://www.qualtrics.com/support/survey-platform/survey-module/question-options/recode-values/#ResetRecodeValues) at the end of an edit and go over all of them to check that they make sense.
 
-- A timer for every page: The timer should be named `timer_[page name]` to connect it to the appropriate page. Note that a block may contain several pages, depending on where the "Page breaks" are allocated.
+- A timer for every page: The timer should be named `tm_[page name]` to connect it to the appropriate page. Note that a block may contain several pages, depending on where the "Page breaks" are allocated.
 
 - Individually randomly generated Completion Code should all have the same format: For example, all start with "T7" and end with the letter T, with 7 digits in between.
 
